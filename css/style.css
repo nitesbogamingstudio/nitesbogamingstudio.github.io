@@ -3,7 +3,7 @@ body {
     font-family: Arial, sans-serif; /*Cambia el tipo de fuente a Arial o sans-serif si Arial no está disponible*/
     font-size: 16px; /*Cambia el tamaño de la fuente a 16 píxeles*/
     line-height: 1.5; /*Cambia la altura de línea a 1.5 veces el tamaño de la fuente*/
-    padding: 0; /*Elimina el relleno predeterminado del cuerpo de la página*/
+    margin: 0 0; /*Elimina el margen predeterminado del cuerpo de la página*/
 }
 
 header {
